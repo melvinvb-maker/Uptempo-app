@@ -4,6 +4,19 @@ import { confusedEditions } from './confused-editions.mjs';
 import { rebirthSets } from './timetable-photos.js';
 
 export const bundledLineups = [
+{
+  "festival": "Bouncehuis",
+  "date": "2027-01-09",
+  "dateEnd": "2027-01-10",
+  "location": "Het EventHuis – De Club, Erp",
+  "hours": "19:00–02:30",
+  "imageUrl": "https://heteventhuis.nl/wp-content/uploads/2026/07/website1080-1080.jpeg",
+  "officialCatalog": true,
+  "catalogKey": "bouncehuis20270109",
+  "lineupEditionYear": 2027,
+  "lineupSource": "https://heteventhuis.nl/project/bouncehuis/",
+  "lineup": []
+},
 ...confusedEditions,
 {
   "festival": "Reminder – Cathedral of Classics",

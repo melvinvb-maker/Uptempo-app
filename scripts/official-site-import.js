@@ -4,6 +4,19 @@ import { FieldValue } from "firebase-admin/firestore";
 
 export const OFFICIAL_SOURCES = [
 {
+  "festival": "Bouncehuis",
+  "date": "2027-01-09",
+  "dateEnd": "2027-01-10",
+  "location": "Het EventHuis – De Club, Erp",
+  "hours": "19:00–02:30",
+  "imageUrl": "https://heteventhuis.nl/wp-content/uploads/2026/07/website1080-1080.jpeg",
+  "catalogId": "bouncehuis20270109",
+  "editionYear": 2027,
+  "aliases": [],
+  "url": "https://heteventhuis.nl/project/bouncehuis/",
+  "staticLineup": []
+},
+{
   "festival": "Reminder – Cathedral of Classics",
   "date": "2027-03-13",
   "dateEnd": "2027-03-13",
