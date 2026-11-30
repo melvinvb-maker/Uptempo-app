@@ -1446,7 +1446,6 @@ export const OFFICIAL_SOURCES = [
   "dateEnd": "2027-03-27",
   "location": "Brabanthallen, ’s-Hertogenbosch",
   "url": "https://www.mastersofhardcore.com/en/masters-of-hardcore-2027-the-masterplan",
-  "imageUrl": "https://melvinvb-maker.github.io/Uptempo-app/images/festivals/masters-the-masterplan-2027.webp",
   "aliases": [],
   "editionYear": 2027
 },
@@ -2067,7 +2066,7 @@ export const OFFICIAL_SOURCES = [
     "start": "22:30",
     "end": "23:00"
   }
-], sourcePost: "https://melvinvb-maker.github.io/Uptempo-app/images/festivals/clubtempo-2026-main-timetable.jpg", festival: "Gezellige Clubtempo", aliases: ["Gezellige Clubtempo XXL"], url: "https://www.013.nl/programma/160082/gezellige-clubtempo-xxl-2026", editionYear: 2026, date: "2026-12-12", location: "013 Poppodium, Tilburg", imageUrl: "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1250x680_crop_center-center_none/Gezellige-Clubtempo-Banner-01.jpg" },
+], sourcePost: "https://www.013.nl/programma/160082/gezellige-clubtempo-xxl-2026", festival: "Gezellige Clubtempo", aliases: ["Gezellige Clubtempo XXL"], url: "https://www.013.nl/programma/160082/gezellige-clubtempo-xxl-2026", editionYear: 2026, date: "2026-12-12", location: "013 Poppodium, Tilburg", imageUrl: "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1250x680_crop_center-center_none/Gezellige-Clubtempo-Banner-01.jpg" },
 ];
 
 function htmlToText(html) {
