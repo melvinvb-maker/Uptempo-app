@@ -1439,7 +1439,6 @@ export const bundledLineups = [
   "date": "2027-03-27",
   "dateEnd": "2027-03-27",
   "location": "Brabanthallen, ’s-Hertogenbosch",
-  "imageUrl": "https://melvinvb-maker.github.io/Uptempo-app/images/festivals/masters-the-masterplan-2027.webp",
   "officialCatalog": true,
   "lineupSource": "https://www.mastersofhardcore.com/en/masters-of-hardcore-2027-the-masterplan",
   "lineupEditionYear": 2027,
@@ -1672,7 +1671,7 @@ export const bundledLineups = [
     "imageUrl": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1250x680_crop_center-center_none/Gezellige-Clubtempo-Banner-01.jpg",
     "officialCatalog": true,
     "lineupEditionYear": 2026,
-    "lineupSource": "https://melvinvb-maker.github.io/Uptempo-app/images/festivals/clubtempo-2026-main-timetable.jpg",
+    "lineupSource": "https://www.013.nl/programma/160082/gezellige-clubtempo-xxl-2026",
     "lineup": [
   {
     "artist": "Misfits vs RMPAGE (contest winners)",

@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "lint": "eslint --no-eslintrc -c .eslintrc.json ../app.js ../utils.js ../artists.js ../planning.js ../festival-data.js ../festival-guide.js ../timetable-photos.js ../auto-photos.js ../artist-bios.js ../service-worker.js",
+    "lint": "eslint --no-eslintrc -c .eslintrc.json ../app.js ../utils.js ../artists.js ../planning.js ../photo-credits.js ../festival-data.js ../festival-guide.js ../timetable-photos.js ../auto-photos.js ../artist-bios.js ../service-worker.js",
     "smoke": "node smoke.mjs",
     "rules": "firebase emulators:exec --config ../firebase.json --only firestore --project demo-uptempo \"node rules.test.mjs\""
   },

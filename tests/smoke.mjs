@@ -60,7 +60,8 @@ const server = http.createServer(async (request, response) => {
 await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
 const url = `http://127.0.0.1:${server.address().port}/`;
 
-const browser = await chromium.launch();
+// CHROMIUM_PATH lets the test use an already installed Chromium instead of Playwright's own.
+const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
 try {
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, acceptDownloads: true, timezoneId: 'Europe/Amsterdam' });
   // Outside services (Firebase, festival images) are not needed for these checks.
@@ -149,7 +150,14 @@ try {
   await page.click('.profileList [data-artist-info]');
   await page.waitForSelector('#artistDialog[open]');
   check((await page.textContent('#artistDialog h2')).trim().length > 0, 'artist dialog opens with a name');
+  const credit = await page.$eval('#artistDialog .photoCredit', el => el.hidden ? '' : el.textContent);
+  const hasPhoto = await page.$eval('#artistDialog img', img => !img.hidden);
+  check(!hasPhoto || /^Foto: \S/.test(credit), 'a shown artist photo has a source credit');
   await page.keyboard.press('Escape');
+
+  await page.click('.tab:has-text("Meer")');
+  await page.click('.menuTile[data-tab="about"]');
+  check(await page.$$eval('#photoSources a', links => links.length) > 5, '"Over & rechten" lists the photo sources');
 
   console.log('Chat and season');
   await page.click('#guideLaunch');

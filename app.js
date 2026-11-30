@@ -4,6 +4,7 @@ import { firebaseEnabled, firebaseConfig } from './firebase-config.js';
 import { toast, stored, normalizeFestivalName, dayName, clockMinute, isoDay, clock, fmt, esc, startOfToday, downloadFile, fileName } from './utils.js';
 import { artistKey, photoFor, setPhotos, profileName, performers, resolveArtist } from './artists.js';
 import { setKey, timedSets, scheduledSets, icsText, icsTime, icsFold, planImage } from './planning.js';
+import { photoCredit, photoSourceLinks } from './photo-credits.js';
 
 const $ = s => document.querySelector(s);
 
@@ -928,8 +929,11 @@ function showArtist(label, chosen) {
   dialog.querySelector('.artistBio').textContent = bio;
   dialog.querySelector('.artistSection').textContent = record ? 'Biografie' : 'In het programma';
   const image = dialog.querySelector('img');
+  const credit = dialog.querySelector('.photoCredit');
   image.hidden = !photo;
-  if (photo) { image.onerror = () => {image.hidden = true;}; image.src = photo; image.alt = name; }
+  credit.hidden = !photo;
+  credit.textContent = photo ? 'Foto: ' + photoCredit(photo) : '';
+  if (photo) { image.onerror = () => {image.hidden = true; credit.hidden = true;}; image.src = photo; image.alt = name; }
   else image.removeAttribute('src');
   const links = dialog.querySelector('.artistMembers');
   links.replaceChildren();
@@ -1212,13 +1216,6 @@ function renderLineup() {
       ${visible.length ? '<details class="profileList"><summary>Artiestenprofielen</summary>'+[...new Set(visible.map(a => a.artist))].map(artist => artistLink({artist})).join('')+'</details>' : ''}
       ${mapLink(selected)}${source}
     </div>
-    ${selected.date === '2027-03-27' && /masters of hardcore/i.test(selected.name) ? `<section class="card masters-gallery">
-      <h3>Sfeerbeelden · Masters of Hardcore 2026</h3>
-      <div>
-        <a href="images/festivals/masters-2026-1.webp"><img loading="lazy" src="images/festivals/masters-2026-1.webp" alt="Het publiek voor het goudverlichte podium van Masters of Hardcore"></a>
-        <a href="images/festivals/masters-2026-2.webp"><img loading="lazy" src="images/festivals/masters-2026-2.webp" alt="Lichtbundels boven de dansvloer van Masters of Hardcore"></a>
-      </div>
-    </section>` : ''}
   `;
 
   const download = container.querySelector('[data-download-timetable]');
@@ -1350,7 +1347,15 @@ function renderOfflineList() {
     : '<p>Nog niets bewaard. Open een festival en tik op “Bewaar offline”; het programma staat dan hier, ook zonder internet.</p>';
 }
 
+// "Over & rechten": the photo sources, each linking to the page the photos come from.
+function renderAbout() {
+  const list = $('#photoSources');
+  if (!list || list.childElementCount) return;
+  list.innerHTML = photoSourceLinks.map(([name, url]) => '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+'</a>').join('');
+}
+
 function renderAll() {
+  renderAbout();
   renderOfflineList();
   render();
   renderCal();
