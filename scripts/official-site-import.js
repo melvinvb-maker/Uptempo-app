@@ -14,7 +14,18 @@ export const OFFICIAL_SOURCES = [
   "editionYear": 2027,
   "aliases": [],
   "url": "https://heteventhuis.nl/project/bouncehuis/",
-  "staticLineup": []
+  "host": "MC Silviolence",
+  "staticLineup": [
+    {"artist":"Samynator","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"TMO","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Bössels","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Maistrø","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"MT vs Invicious","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Eclypse vs Roekeloos","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Slivovice vs Jellix","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"D-Stroy vs Sickdog","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Korrupt vs Mutant","stage":"","day":"Saturday","start":"","end":""}
+  ]
 },
 {
   "festival": "Reminder – Cathedral of Classics",

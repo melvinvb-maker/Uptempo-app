@@ -14,8 +14,19 @@ export const bundledLineups = [
   "officialCatalog": true,
   "catalogKey": "bouncehuis20270109",
   "lineupEditionYear": 2027,
-  "lineupSource": "https://heteventhuis.nl/project/bouncehuis/",
-  "lineup": []
+  "host": "MC Silviolence",
+  "lineupSource": "https://www.instagram.com/bouncehuis.event/",
+  "lineup": [
+    {"artist":"Samynator","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"TMO","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Bössels","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Maistrø","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"MT vs Invicious","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Eclypse vs Roekeloos","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Slivovice vs Jellix","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"D-Stroy vs Sickdog","stage":"","day":"Saturday","start":"","end":""},
+    {"artist":"Korrupt vs Mutant","stage":"","day":"Saturday","start":"","end":""}
+  ]
 },
 ...confusedEditions,
 {
